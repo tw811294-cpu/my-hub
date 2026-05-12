@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1>My Hub</h1>
+
+    <div class="tabs">
+      <button onclick="showTab('games')">Games</button>
+      <button onclick="showTab('apps')">Apps</button>
+      <button onclick="showTab('settings')">Settings</button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- GAMES -->
+    <section id="games" class="tab-content">
+      <h2>Games</h2>
+
+      <div class="card-grid">
+
+        <div class="card" onclick="window.open('https://poki.com/en/g/polytrack', '_blank')">
+          Polytrack
+        </div>
+
+        <div class="card" onclick="window.open('https://krunker.io', '_blank')">
+          Krunker (FPS)
+        </div>
+
+        <div class="card" onclick="window.open('https://shellshock.io', '_blank')">
+          Shell Shockers
+        </div>
+
+        <div class="card" onclick="window.open('https://slowroads.io', '_blank')">
+          Slow Roads (Driving)
+        </div>
+
+        <div class="card" onclick="window.open('https://tetris.com/play-tetris', '_blank')">
+          Tetris
+        </div>
+
+      </div>
+    </section>
+
+    <!-- APPS -->
+    <section id="apps" class="tab-content hidden">
+      <h2>Apps</h2>
+
+      <div class="card-grid">
+
+        <div class="card" onclick="window.open('https://www.google.com', '_blank')">
+          Google
+        </div>
+
+        <div class="card" onclick="window.open('https://www.youtube.com', '_blank')">
+          YouTube
+        </div>
+
+        <div class="card" onclick="window.open('https://www.wikipedia.org', '_blank')">
+          Wikipedia
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SETTINGS -->
+    <section id="settings" class="tab-content hidden">
+      <h2>Settings</h2>
+
+      <button onclick="toggleTheme()">Toggle Theme</button>
+
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
+<div class="search-bar">
+  <input id="searchInput" placeholder="Search the web..." />
+  <button onclick="search()">Go</button>
+</div>
